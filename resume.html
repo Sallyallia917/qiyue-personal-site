@@ -26,7 +26,7 @@
 <div class="portfolio-main"><main class="resume-page resume-page-v2">
 <div class="resume-topline"><a href="index.html">← 返回个人首页</a><span class="resume-topline-label">求职简历</span></div>
 <section class="resume-hero"><div class="resume-hero-kicker"><a class="resume-public-link" href="https://sallyallia917.github.io/qiyue-personal-site/" target="_blank" rel="noopener noreferrer">查看个人网站 ↗</a><button class="resume-download-button" type="button" onclick="window.print()">导出 ↓</button></div><h1 class="resume-name-line">李七月 <em>AI 应用产品经理｜企业服务 · 营销服务 · 业务流程 Agent</em></h1>
-<p class="resume-summary">具备 CRM 实施、软件测试、B 端产品与 AI 产品运营经历，聚焦企业服务、营销服务及业务流程 Agent。<br>从业务任务与组织协作出发，拆解角色、数据、权限、规则和状态，设计 LLM、RAG、工具与人工协作边界，并通过原型、自动化测试和场景验收验证产品行为。<br>代表实践：EES 酒旅服务 Agent、Coffee Growth Engine、AI 医患沟通自动化。</p>
+<p class="resume-summary">具备 CRM 实施、软件测试、B 端产品与 AI 产品运营经历，聚焦企业服务、营销服务及业务流程 Agent。<br>擅长从业务任务与组织协作出发，拆解角色、数据、权限、规则和状态，设计 LLM、RAG、工具与人工协作边界，并通过原型、自动化测试和场景验收验证产品行为。</p><div class="resume-position-tags"><span>业务建模与产品规划</span><span>AI 应用与 Agent 工作流</span><span>工程验证与质量治理</span></div>
 </section>
 <section class="resume-section"><div class="resume-section-title"><span>01</span><h2>核心能力</h2></div><div class="resume-skills">
 <article><h3>企业业务建模与产品规划</h3><p>从用户任务、业务目标和组织角色识别问题，拆解流程、数据关系、权限、规则与状态，形成可讨论、可验证的产品需求。</p></article>
@@ -35,12 +35,11 @@
 <article><h3>工程验证与质量治理</h3><p>通过原型、测试集、场景验收、错误归因与回归测试验证系统行为，区分自动化测试结果与真实业务效果。</p></article>
 </div><p class="resume-evidence-note">能力基础：CRM 实施、B 端产品、软件测试与 AI 产品运营。<span>专业学习：Salesforce Trailhead · Ranger 等级。</span></p></section>
 <section class="resume-section resume-projects-section"><div class="resume-section-title"><span>02</span><h2>代表项目</h2></div><div class="resume-project-grid">
-<article class="resume-project resume-project-ees"><div class="resume-project-head"><h3><a href="https://sallyallia917.github.io/qiyue-personal-site/ees-agent.html">EES 酒旅服务 AI 工作流 ↗</a></h3><span class="resume-tag">独立应用原型 · 酒旅服务 Agent</span></div>
-<p><b>业务问题：</b>住客请求涉及门店知识、订单事实、维修投诉、退款与安全风险；服务事项往往需要多个岗位协作，不能把一次 AI 回复或单个任务完成等同于问题解决。</p>
-<p><b>产品设计：</b>以订单、Ticket、Task 建立分层领域模型：一张 Ticket 可拆分多个独立 Task；TaskService 管理 OPEN、ACCEPTED、IN_PROGRESS、BLOCKED、PENDING_REVIEW、COMPLETED、CANCELLED 等状态。所有 Task 完成后，Ticket 仍保持 PROCESSING，等待工作人员人工确认后才 RESOLVED。退款先创建核验 Task；住客不认可核验结果时，再创建协商跟进 Task。</p>
-<p><b>可靠性治理：</b>同一订单、同一 issue_type 永久复用原 Ticket，覆盖所有状态；历史重复 Ticket 通过 duplicate_of_ticket_id 关联归档，Ticket、Task 与既有事件不物理删除；未启动的重复 Task 取消并追加审计事件，建立永久唯一索引。</p>
-<p><b>质量验证：</b>当前分支全量自动化测试 197 项通过。历史库迁移后保留 8 张 Ticket、3 个 Task、10 条 Task Event；核验 2 张重复 Ticket 指向主工单、2 个已完成 Task 保留、1 个未启动 Task 取消并追加 1 条审计事件、永久唯一索引建立、外键错误为 0。界面端到端验收仍待完成。</p>
-<p><b>原型边界：</b>使用模拟订单和本地 SQLite 数据；TaskService 领域逻辑有独立自动化测试，但员工端 Task 接单、执行、完成与 Ticket 关闭的 UI 闭环尚未完成端到端验收。未接入真实 PMS / OTA / CRM，未执行真实退款、改期、开票或现场派单。</p><a class="resume-detail-link" href="https://sallyallia917.github.io/qiyue-personal-site/ees-agent.html">查看 EES 项目详情 ↗</a></article>
+<article class="resume-project resume-project-ees"><div class="resume-project-head"><h3><a href="ees-agent.html">EES 酒旅服务 Agent ↗</a></h3><span class="resume-tag">核心案例 · 独立应用原型</span></div>
+<p><b>业务问题：</b>住客请求横跨公共知识、个人订单、现场服务、退款与安全风险；一个问题可能涉及多个岗位，AI 回复不能替代业务处理与结果确认。</p>
+<div class="resume-project-core"><b>核心产品设计</b><ul><li>建立 Order / Ticket / Task 分层模型：Ticket 承载住客问题，多个 Task 对应不同岗位的处理责任。</li><li>设计 Task 独立状态机；任务全部完成后 Ticket 仍为 PROCESSING，需工作人员人工确认才转为 RESOLVED。</li><li>同一订单、同一 issue_type 永久复用原 Ticket；历史重复记录逻辑归档，未启动的重复 Task 取消并追加审计。</li><li>退款先核验；住客不认可核验结果时，再创建协商跟进 Task。</li></ul></div>
+<div class="resume-project-evidence"><b>验证证据</b><span>197 项自动化测试通过</span><span>8 Ticket / 3 Task / 10 Event 历史迁移核验</span><span>永久唯一索引建立 · 外键检查无错误</span></div>
+<p class="resume-project-boundary"><b>原型边界：</b>模拟订单 + 本地 SQLite；员工端 Task 操作 UI 尚待端到端验收；未接入真实 PMS / OTA / CRM，未执行真实退款、派单或开票。</p><a class="resume-detail-link" href="ees-agent.html">查看 EES 项目详情 ↗</a></article>
 <article class="resume-project resume-project-scrm"><div class="resume-project-head"><h3><a href="https://sallyallia917.github.io/qiyue-personal-site/ai-scrm.html">AI 医患沟通自动化 ↗</a></h3><span class="resume-tag">真实业务场景实践</span></div>
 <p><b>场景：</b>医患沟通与健康管理中的自动回复适配、回答质量和风险控制。</p>
 <p><b>参与工作：</b>围绕场景适配、回复质量与人工接管开展分析，参与模型 / 方案比较、Prompt 与回复规则迭代，以及 AI + 人工协作 SOP 梳理。</p>
