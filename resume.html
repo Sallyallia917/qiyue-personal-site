@@ -35,11 +35,12 @@
 <article><h3>工程验证与质量治理</h3><p>通过原型、测试集、场景验收、错误归因与回归测试验证系统行为，区分自动化测试结果与真实业务效果。</p></article>
 </div><p class="resume-evidence-note">能力基础：CRM 实施、B 端产品、软件测试与 AI 产品运营。<span>专业学习：Salesforce Trailhead · Ranger 等级。</span></p></section>
 <section class="resume-section resume-projects-section"><div class="resume-section-title"><span>02</span><h2>代表项目</h2></div><div class="resume-project-grid">
-<article class="resume-project resume-project-ees"><div class="resume-project-head"><h3><a href="https://sallyallia917.github.io/qiyue-personal-site/ees-agent.html">EES 酒旅服务 AI 工作流 ↗</a></h3><span class="resume-tag">独立应用原型 · MVP 2.0.5</span></div>
-<p><b>业务问题：</b>住客请求横跨知识咨询、个人订单、服务处理与安全事件，不能用单一问答机制处理。</p>
-<p><b>产品设计：</b>设计混合意图路由，组合 RAG、业务规则、订单只读查询、上下文管理与本地工单流程；明确不同任务的数据来源、权限校验、确认动作和人工接管条件。</p>
-<p><b>质量验证：</b>自动化测试 288 项通过（Pytest 151、RAG 22、Routing 37、Hybrid Routing 78）；10 项 UI 场景验收发现提交与状态承接缺陷，并纳入后续修正。</p>
-<p><b>原型边界：</b>使用模拟订单和本地数据，未接入真实 PMS / OTA / CRM，未执行真实退款、改期、开票或派单。</p><a class="resume-detail-link" href="https://sallyallia917.github.io/qiyue-personal-site/ees-agent.html">查看 EES 项目详情 ↗</a></article>
+<article class="resume-project resume-project-ees"><div class="resume-project-head"><h3><a href="https://sallyallia917.github.io/qiyue-personal-site/ees-agent.html">EES 酒旅服务 AI 工作流 ↗</a></h3><span class="resume-tag">独立应用原型 · 工单领域治理迭代</span></div>
+<p><b>业务问题：</b>住客请求横跨知识咨询、个人订单、服务处理与安全事件，不能用单一问答机制处理；服务任务完成也不等于业务工单可以自动关闭。</p>
+<p><b>产品设计：</b>组合 LLM、RAG 与确定性业务规则，设计订单、工单、任务之间的领域关系及独立状态流转；明确同订单同类问题永久复用工单、任务完成后待人工确认的业务规则。</p>
+<p><b>可靠性治理：</b>实现历史重复工单逻辑归档，保留原工单、任务及事件记录；取消未执行的重复任务并追加审计事件，建立跨终态永久唯一约束。</p>
+<p><b>质量验证：</b>当前分支全量自动化测试 197 项通过；完成本地历史数据迁移，核验工单 / 任务记录保留、重复关系、迁移审计事件、唯一索引及外键完整性。界面端到端验收进行中。</p>
+<p><b>原型边界：</b>使用模拟订单和本地 SQLite 数据，未接入真实 PMS / OTA / CRM，未执行真实退款、改期、开票或现场派单。</p><a class="resume-detail-link" href="https://sallyallia917.github.io/qiyue-personal-site/ees-agent.html">查看 EES 项目详情 ↗</a></article>
 <article class="resume-project resume-project-scrm"><div class="resume-project-head"><h3><a href="https://sallyallia917.github.io/qiyue-personal-site/ai-scrm.html">AI 医患沟通自动化 ↗</a></h3><span class="resume-tag">真实业务场景实践</span></div>
 <p><b>场景：</b>医患沟通与健康管理中的自动回复适配、回答质量和风险控制。</p>
 <p><b>参与工作：</b>围绕场景适配、回复质量与人工接管开展分析，参与模型 / 方案比较、Prompt 与回复规则迭代，以及 AI + 人工协作 SOP 梳理。</p>
