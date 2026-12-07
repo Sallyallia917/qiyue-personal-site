@@ -4303,3 +4303,10 @@ body.portfolio-v2 .portfolio-main .resume-section > .resume-section-title{
  .portfolio-v2 .resume-project-ees,.portfolio-v2 .resume-project-history{grid-column:auto}
 }
 @media print{.portfolio-v2 .resume-project{break-inside:avoid;page-break-inside:avoid}.portfolio-v2 .version-details{display:none}}
+
+/* 2026-12-07: resume toolset and concise supporting case hierarchy */
+.portfolio-v2 .resume-evidence-note{margin-top:14px;padding-top:12px;border-top:1px solid #e0dcd4;font:400 11px/1.9 "Noto Serif SC",serif;color:#706d73}
+.portfolio-v2 .resume-evidence-note b{color:#4d4653;font-weight:600}
+.portfolio-v2 .version-details{margin-top:12px;border-top:1px solid var(--pc-line);padding-top:10px}
+.portfolio-v2 .version-details summary{cursor:pointer;color:var(--pc-accent);font-size:12px;letter-spacing:.02em}
+.portfolio-v2 .version-details[open] summary{margin-bottom:12px}
