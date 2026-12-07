@@ -6,7 +6,7 @@
 <meta name="description" content="企业 CRM、商品交易、渠道经销、供应链与物流平台等历史项目经验。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="styles.css?v=20261207-1"><link rel="stylesheet" href="theme.css">
 </head>
 <body data-page="experience" class="portfolio-v2 portfolio-subpage">
 <div class="portfolio-shell">
@@ -25,48 +25,48 @@
 <div class="sidebar-bottom"><a class="portfolio-brand portfolio-brand-bottom" href="index.html">幽微处见</a></div></aside>
 <div class="portfolio-main"><main class="resume-page resume-page-v2">
 <div class="resume-topline"><a href="resume.html">← 返回求职简历</a></div>
-<section class="resume-hero"><h1>企业级系统项目 <em>｜从业务流程到产品交付</em></h1><p class="resume-summary">围绕 CRM 客户经营、商品与交易、渠道经销、供应链及物流等企业业务场景，呈现相关经历中的业务流程理解、系统规则与协同问题。页面按业务域归纳，不将参与过的模块等同于个人独立负责的全部范围。</p></section>
-<section class="resume-section"><div class="resume-section-title"><span>01</span><h2>CRM 与客户经营系统</h2></div>
-<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 客户关系管理</span><span>CRM 实施顾问 · B 端产品相关经历</span></div>
+<section class="resume-hero"><div class="section-label">企业软件项目档案</div><h1>企业级系统产品 <em>｜复杂业务、多端协同与线下流程数字化</em></h1><p class="resume-summary">这段经历的差异化不在于接触过多少系统名称，而在于从 CRM 实施、软件测试到 B 端产品工作，长期面对企业真实业务中的角色、数据、流程、规则、设备与异常处理。TMS 与智能计量是个人负责范围和产品决策证据相对清晰的重点项目；CRM、商品交易及渠道系统作为不同业务域的经验补充。</p><div class="resume-position-tags"><span>企业业务流程建模</span><span>多端产品设计</span><span>设备与系统协同</span><span>质量与异常治理</span></div></section>
+<section class="resume-section"><div class="resume-section-title"><span>01</span><h2>TMS 运输管理与智能计量</h2></div>
+<article class="history-project-card"><div class="history-project-meta"><span>重点项目 / 物流履约与现场作业数字化</span><span>产品主要模块负责 · 关键方案设计</span></div>
+<h3>把货运计划、车辆执行、现场计量与业务结算连接成可追踪流程</h3>
+<p><b>业务场景：</b>企业货运涉及货主、承运方、司机、现场操作人员等多角色。业务从货运计划发布开始，经过承运、车辆执行、出入场、装卸货、计量，最终关联采购 / 销售业务和结算。线下计量需要与运输计划及业务单据对应，异常情况还需保留人工处理和续办路径。</p>
+<p><b>个人负责范围：</b>负责 TMS 货主端、司机端小程序及 PC 后台的主要产品模块，围绕货运计划、承运、车辆计划执行、运输合同、车辆出入场、装卸货、计量及结算梳理流程与产品方案；主导智能计量相关关键业务流程和设备联动方案，并与研发、实施及业务团队协作推进。</p>
+<h3>关键产品决策一：按运输计划组织车辆与业务任务</h3>
+<ul><li>将货运计划、承运信息与车辆执行建立关联，使司机端执行和 PC 后台管理围绕同一运输任务衔接。</li><li>根据计划中的采购、销售及装卸货信息，组织相应计量任务；避免现场计量记录脱离业务计划独立存在。</li><li>覆盖正常出入场、装卸货及计量流程，同时保留异常记录和人工处理后续办机制。</li></ul>
+<h3>关键产品决策二：采购与销售双任务复用称重数据</h3>
+<p>在同一车辆先采购卸货、再销售装货的双任务场景中，设计三次称重衔接：</p>
+<div class="state-flow-block"><h3>双任务称重顺序</h3><div class="state-flow"><span>采购毛重</span><i>→</i><span>卸货后皮重</span><i>→</i><span>销售毛重</span></div><p class="diagram-rule">第二次称重得到的皮重，同时作为后续销售任务的皮重依据，复用计量数据，避免重复称重。</p></div>
+<p>这一设计处理的不是单一称重页面，而是两个业务任务之间的数据衔接与规则关系：采购任务完成卸货计量后，后续销售任务可以复用已获得的车辆皮重数据，减少重复操作，同时保持采购、销售各自的任务语义。</p>
+<h3>关键产品决策三：设备联动与异常续办</h3>
+<ul><li>推动刷卡设备与计量设备对接，车辆按运输计划及现场刷卡触发相应计量流程。</li><li>对计量或现场执行中的异常保留记录；由人工处理异常后继续后续流程，而不是将异常路径视为不存在。</li></ul>
+<p><b>交付与结果边界：</b>相关产品已上线并在企业实际使用。没有开展系统性量化效果评估，因此不报告拥堵下降比例、效率提升比例、人工成本节省或履约率变化。</p>
+<p><b>能力证据：</b>复杂流程建模、跨端产品设计、业务单据与状态衔接、设备协同、异常处理及上线交付。</p>
+</article></section>
+<section class="resume-section"><div class="resume-section-title"><span>02</span><h2>CRM 与客户经营系统</h2></div>
+<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 客户关系管理</span><span>CRM 实施与企业产品相关经历</span></div>
 <h3>围绕客户全生命周期组织销售与服务信息</h3>
-<p><b>业务背景：</b>企业客户信息分散在不同业务环节，销售跟进、客户归属与过程记录需要在统一系统中沉淀，支持团队协同和管理决策。</p>
-<p><b>涉及业务流程：</b>客户建档与信息维护、客户 360 视图、客户分层与生命周期管理、线索收集 / 分配 / 回收、销售漏斗、客户跟进记录。</p>
-<p><b>产品工作：</b>参与 CRM 实施及企业 CRM 产品相关工作，围绕业务角色、客户数据、归属规则、跟进状态和流程衔接开展需求梳理与系统协作。当前档案按业务域归纳经历，具体负责模块、方案文档及交付结果仍需结合原始项目材料逐项核实。</p>
-<p><b>关键产品问题：</b>客户主数据如何保持一致；线索如何分配、回收并避免归属冲突；销售过程如何从个人跟进转化为可追踪的组织流程。</p>
-<p><b>能力沉淀：</b>客户主数据建模、生命周期管理、角色权限、销售流程与组织协同。</p>
+<p><b>涉及业务范围：</b>客户资料与客户 360 视图、客户分层及生命周期、线索收集 / 分配 / 回收、销售漏斗、客户跟进记录等。</p>
+<p><b>经验重点：</b>从 CRM 实施与产品相关工作中理解客户主数据、客户归属、角色权限、销售过程记录及团队协作问题；关注线索分配与回收规则、客户信息一致性，以及销售过程如何形成可追踪的组织流程。</p>
+<p><b>职责口径：</b>按 CRM 实施与产品相关经历呈现，不将涉及的全部功能模块表述为个人独立负责。</p>
 </article></section>
-<section class="resume-section"><div class="resume-section-title"><span>02</span><h2>商品中台、合同与交易系统</h2></div>
-<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 商品与交易</span><span>B 端产品经理相关经历</span></div>
+<section class="resume-section"><div class="resume-section-title"><span>03</span><h2>商品中台、合同与交易系统</h2></div>
+<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 商品与交易</span><span>B 端产品相关经历</span></div>
 <h3>连接商品信息、销售约束与订单履约</h3>
-<p><b>业务背景：</b>商品从配置、定价、库存到售卖和履约，涉及多角色、多规则及上下游系统协同，需要将商品信息与交易流程建立稳定关联。</p>
-<p><b>涉及业务流程：</b>商品类目 / 属性 / SKU、价格与库存、售卖权限、合同流程、订单创建与审批、履约跟进、退款售后、回款计划及实收跟进。</p>
-<p><b>产品工作：</b>参与商品中台、合同与订单流程设计，梳理商品数据结构、交易约束及订单状态之间的关系，并参与跨系统流程协同、版本推进和上线验收。</p>
-<p><b>关键产品问题：</b>商品配置如何支撑多业务场景；价格、库存和售卖权限如何约束交易；合同、订单、履约与回款如何保持状态一致并支持异常处理。</p>
-<p><b>能力沉淀：</b>商品主数据、交易规则、订单状态建模、跨系统数据一致性与异常流程设计。</p>
+<p><b>涉及业务范围：</b>商品类目 / 属性 / SKU、价格与库存、售卖权限、合同流程、订单创建与审批、履约跟进、退款售后、回款计划及实收跟进。</p>
+<p><b>经验重点：</b>理解商品配置、价格库存与售卖权限对交易的约束，以及合同、订单、履约和回款之间的状态衔接；关注跨系统数据一致性和异常处理。</p>
+<p><b>职责口径：</b>作为企业产品经历中的相关业务域呈现，具体模块归属以可核实的项目交付材料为准。</p>
 </article></section>
-<section class="resume-section"><div class="resume-section-title"><span>03</span><h2>渠道与经销商管理系统</h2></div>
-<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 渠道运营</span><span>B 端产品经理相关经历</span></div>
-<h3>将合作伙伴网络、授权关系与结算规则产品化</h3>
-<p><b>业务背景：</b>渠道业务包含不同类型和层级的合作伙伴，企业需要管理伙伴关系、经营权限、商品授权、订单和佣金结算。</p>
-<p><b>涉及业务流程：</b>合作伙伴类型与层级、经销商下级网络、授权商品与价格查询、订单查询、佣金计算及结算。</p>
-<p><b>产品工作：</b>参与渠道与经销商相关功能设计，梳理伙伴层级、授权范围、订单信息和佣金结算之间的业务关系。</p>
-<p><b>关键产品问题：</b>伙伴层级变化如何影响授权与数据可见范围；佣金规则如何与订单和结算关联；渠道网络如何支持查询与管理。</p>
-<p><b>能力沉淀：</b>多层级组织关系、数据权限、授权规则、佣金计算与结算流程。</p>
+<section class="resume-section"><div class="resume-section-title"><span>04</span><h2>渠道与经销商管理</h2></div>
+<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 渠道运营</span><span>部分产品模块负责</span></div>
+<h3>把层级经销关系与内部销售管理转化为系统能力</h3>
+<p><b>个人工作：</b>负责过企业内部层级经销商体系、虚拟产品分销工具及销售人员管理相关产品工作。</p>
+<p><b>业务关注：</b>经销商层级与上下级关系、产品分销、销售人员组织与管理，以及不同角色在渠道业务中的协作和信息管理。</p>
+<p><b>能力证据：</b>多层级组织关系建模、渠道业务规则梳理、销售管理工具设计。</p>
 </article></section>
-<section class="resume-section"><div class="resume-section-title"><span>04</span><h2>智能计量、供应链与物流平台</h2></div>
-<article class="history-project-card"><div class="history-project-meta"><span>业务域 / 运营与履约</span><span>产品与测试相关经历</span></div>
-<h3>把线下运营环节转化为可追踪的系统流程</h3>
-<p><b>业务背景：</b>计量、采购、生产、配送与物流涉及现场操作、业务单据和跨环节协作，系统需要连接线下执行与线上数据记录。</p>
-<p><b>涉及业务流程：</b>智能计量、采购需求、生产协同、配送安排、物流过程及相关业务数据流转。</p>
-<p><b>产品工作：</b>参与智能计量、采购 / 生产 / 配送及物流平台建设，开展业务调研、流程梳理、系统协同、版本推进与上线验收相关工作。</p>
-<p><b>关键产品问题：</b>线下作业节点如何形成可追踪记录；上下游单据和状态如何衔接；异常、延迟和数据缺失如何被发现与处理。</p>
-<p><b>能力沉淀：</b>线下业务数字化、流程状态管理、跨系统协同、测试验收与交付风险识别。</p>
-</article></section>
-<section class="resume-section"><div class="resume-section-title"><span>05</span><h2>贯穿项目的产品与交付能力</h2></div>
-<div class="resume-skills history-skills"><article><h3>需求调研与业务建模</h3><p>从业务角色、目标、流程、数据和规则入手，将口头需求拆解为可讨论、可设计的产品问题。</p></article><article><h3>系统流程与规则设计</h3><p>关注主数据、权限、状态、交易规则、异常路径及跨系统依赖，减少局部功能与整体业务脱节。</p></article><article><h3>测试与质量验证</h3><p>结合测试工程经验关注正常路径、边界条件、异常状态和上线验收，推动问题定位与回归验证。</p></article></div>
-
+<section class="resume-section"><div class="resume-section-title"><span>05</span><h2>复合经历形成的产品能力</h2></div>
+<div class="resume-skills history-skills"><article><h3>实施视角：理解真实业务如何运行</h3><p>从 CRM 实施顾问经历出发，理解企业角色、业务规则、客户现场和系统落地之间的关系。</p></article><article><h3>测试视角：识别边界与异常</h3><p>软件测试经历强化对正常路径、异常状态、数据一致性、边界条件和回归验证的关注。</p></article><article><h3>产品视角：将业务转化为系统方案</h3><p>B 端产品经历进一步将业务目标拆解为流程、对象、状态、权限、交互和跨系统协同方案。</p></article></div>
+<p class="resume-evidence-note">这段企业软件经历与后续 AI 产品实践形成互补：前者提供真实业务和系统建设经验，水滴项目呈现企业 AI 场景中的运营与效果分析，EES / Coffee 则进一步呈现独立 AI 应用设计和验证。</p>
 </section>
-
 </main><footer class="portfolio-footer subpage-footer"><span>幽微处见</span><span>历史项目档案</span><span><a href="resume.html">返回简历 ↗</a></span></footer></div></div>
 
 </body></html>
