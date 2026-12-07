@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261112-3"><link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="styles.css?v=20261207-1"><link rel="stylesheet" href="theme.css">
 </head>
 <body data-page="home" class="portfolio-v2">
 <div class="portfolio-shell">
@@ -26,12 +26,10 @@
       <p class="sidebar-research">持续研究：历史与组织、商业与人性，以及技术如何影响人的选择与协作。</p>
     </div>
     <nav class="portfolio-nav" aria-label="页面导航">
-<a href="index.html#about"><span></span>个人介绍</a>
+<a href="index.html#about"><span></span>个人定位</a>
 <a href="index.html#skills"><span></span>核心能力</a>
-<a href="index.html#projects"><span></span>代表项目</a>
+<a href="index.html#projects"><span></span>核心项目</a>
 <a href="index.html#experience"><span></span>经历与教育</a>
-<a href="index.html#philosophy"><span></span>方法论与产品哲学</a>
-<a href="index.html#interests"><span></span>研究与兴趣</a>
 </nav>
 <div class="sidebar-bottom"><a class="portfolio-brand portfolio-brand-bottom" href="index.html">幽微处见</a></div></aside>
 
@@ -45,8 +43,8 @@
       </div>
       <div class="intro-proof">
         <div><span>业务基础</span><strong>B 端产品与系统建设</strong><small>实施 · 测试 · 多端产品 · 业务流程</small></div>
-        <div><span>核心案例</span><strong>EES 酒旅服务 Agent</strong><small>领域建模 · 任务治理 · 人工确认</small></div>
-        <div><span>补充案例</span><strong>Coffee Growth Engine</strong><small>消费者研究 · 营销决策 · AI 原型</small></div>
+        <div><span>企业 AI 项目</span><strong>水滴 AI 产品运营</strong><small>真实场景 · 样本评测 · 方案迭代</small></div>
+        <div><span>独立 AI 产品</span><strong>EES 酒旅服务 Agent</strong><small>领域建模 · 工作流 · 质量验证</small></div>
       </div>
       <div class="intro-header-actions intro-links-below"><a href="resume.html">查看简历 ↗</a><a href="#projects">查看项目 ↓</a></div>
     </section>
@@ -66,46 +64,64 @@
 <section class="portfolio-section" id="projects">
       <div class="section-overline"><span>03 / 代表项目</span><span>业务问题 · 产品决策 · 可验证证据</span></div>
       <h2 class="section-heading">代表项目</h2>
-      <p class="section-lead">EES 是核心产品案例；Coffee 展示研究洞察产品化；AI 医患沟通作为真实业务场景与运营实践补充。</p>
+      <p class="section-lead">水滴呈现真实企业 AI 项目经验；EES 与 Coffee 展示独立完成的 AI 产品设计、原型构建与验证；历史企业项目体现长期 B 端产品能力。</p>
       <div class="project-list project-list-prioritized">
         <article class="project-card project-card-featured">
-          <div class="project-card-top"><span class="project-type">核心案例 · 独立应用原型 · 企业服务</span><span class="project-index">01 / 主案例</span></div>
-          <h3><a href="ees-agent.html">EES 酒旅服务业务流程 Agent <span>↗</span></a></h3>
-          <p class="project-problem"><b>业务问题</b> 住客请求横跨公共知识、个人订单、现场服务、退款与安全风险；多个岗位可能共同处理一个问题，AI 回复不能替代业务执行和结果确认。</p>
-          <div class="project-card-content"><div class="project-card-column"><h4>关键产品决策</h4><ul class="project-decision-list">
-            <li>建立 Order / Ticket / Task 分层：Order 提供业务事实与权限锚点，Ticket 表达住客问题，Task 对应具体岗位的处理动作。</li>
-            <li>设计 Task 独立状态机，区分任务完成与问题解决；全部 Task 完成后，Ticket 仍需人工确认才关闭。</li>
-            <li>同一订单、同一 issue_type 永久复用原 Ticket；退款先核验，住客不认可结果时再创建协商跟进 Task。</li>
-          </ul></div><div class="project-card-column project-card-evidence"><h4>验证证据与原型边界</h4>
-            <p><strong>197 项自动化测试通过</strong>；历史数据迁移保留 8 Ticket、3 Task、10 Event，永久唯一索引建立，外键检查无错误。</p>
-            <p>当前为模拟订单与本地 SQLite 原型；员工端 Task 操作和人工确认 UI 仍待端到端验收，未接入真实 PMS / OTA / CRM，不执行真实退款、派单或开票。</p>
+          <div class="project-card-top"><span class="project-type">核心项目 · 企业实际业务 · AI 产品运营</span><span class="project-index">01 / 企业项目</span></div>
+          <h3><a href="waterdrop.html">水滴筹｜医患沟通与健康管理 AI 服务 <span>↗</span></a></h3>
+          <p class="project-problem"><b>业务问题</b> 医患服务包含健康打卡、科普问答、挂号、购药、复诊等多类型诉求；需要判断哪些场景适合 AI 自动回复，哪些需要 FAQ、医生工单或人工客服协同。</p>
+          <div class="project-card-content"><div class="project-card-column"><h4>个人工作</h4><ul class="project-decision-list">
+            <li>梳理血压 / 心率打卡、健康咨询、挂号、购药、复诊等服务场景，参与意图分类与自动化适配评估。</li>
+            <li>整理并分析约 300 条线上人工样本，参与多模型及 AI 方案测试，观察场景识别、回复质量与不适配问题。</li>
+            <li>根据线上反馈参与 Prompt、场景分类和回复规则迭代，并参与 AI 与人工客服协作、RAG / 转人工方案评估及问题复盘。</li>
+          </ul></div><div class="project-card-column project-card-evidence"><h4>可呈现的验证证据</h4>
+            <p><strong>约 300 条线上人工样本</strong>用于样本观察与方案评测；历史评测口径记录场景识别正确率 90%+、回复话术准确率 95%+。</p>
+            <p>上述比例仅作为当时特定样本与评测口径下的结果，不外推为整体业务准确率、效率提升、成本节约或商业收益；本人职责以运营执行、效果分析和方案评估为主。</p>
           </div></div>
-          <div class="project-tags"><span>业务领域建模</span><span>LLM / RAG / 规则协同</span><span>任务状态与幂等</span><span>异常治理与审计</span><span>自动化评测</span></div>
-          <div class="project-foot"><span>独立原型 · 197 项自动化测试通过 · UI 端到端验收未完成</span><a href="ees-agent.html">查看完整案例 ↗</a></div>
+          <div class="project-tags"><span>真实企业 AI 项目</span><span>场景拆解与分类</span><span>样本评测</span><span>Prompt 迭代</span><span>人机协作</span><span>风险分流</span></div>
+          <div class="project-foot"><span>水滴筹 · AI 产品运营 · 2024.10—2024.12</span><a href="waterdrop.html">查看项目详情 ↗</a></div>
         </article>
         <article class="project-card project-card-supporting">
-          <div class="project-card-top"><span class="project-type">独立应用原型 · 研究驱动产品</span><span class="project-index">02 / 营销决策</span></div>
+          <div class="project-card-top"><span class="project-type">独立应用原型 · 复杂业务建模</span><span class="project-index">02 / AI 产品设计</span></div>
+          <h3><a href="ees-agent.html">EES 酒旅服务业务流程 Agent <span>↗</span></a></h3>
+          <p class="project-problem"><b>业务问题</b> 住客请求横跨公共知识、个人订单、现场服务、退款与安全风险；多个岗位可能共同处理一个问题，AI 回复不能替代业务执行和结果确认。</p>
+          <div class="project-card-content-compact">
+            <p><b>关键设计：</b>建立 Order / Ticket / Task 分层，设计 Task 独立状态机、人工确认、退款核验与协商跟进，以及同订单同问题永久复用工单的去重机制。</p>
+            <p><b>验证证据：</b>197 项自动化测试通过；历史数据迁移保留 8 Ticket、3 Task、10 Event，永久唯一索引建立，外键检查无错误。</p>
+            <p><b>项目边界：</b>模拟订单与本地 SQLite 原型；未接真实 PMS / OTA / CRM，不执行真实退款、派单或开票；员工端操作 UI 尚待端到端验收。</p>
+          </div>
+          <div class="project-tags"><span>领域建模</span><span>Agent / Workflow</span><span>规则治理</span><span>人机协作</span><span>自动化测试</span></div>
+          <div class="project-foot"><span>独立原型 · 产品设计与验证</span><a href="ees-agent.html">查看完整案例 ↗</a></div>
+        </article>
+        <article class="project-card project-card-supporting">
+          <div class="project-card-top"><span class="project-type">独立应用原型 · 研究驱动产品</span><span class="project-index">03 / AI 营销应用</span></div>
           <h3><a href="cafe-engine.html">Coffee Growth Engine <span>↗</span></a></h3>
           <p class="project-problem"><b>业务问题</b> 如何把消费者满意度研究与顾客反馈转化为可追溯的体验分析和会员经营决策，而不是直接把所有问题导向优惠券。</p>
           <div class="project-card-content-compact">
-            <p><b>产品设计：</b>基于 TS 咖啡消费者研究建立 3 个体验维度、19 个测量条目；将反馈数据分析、证据分类与营销规则结合，由确定性规则校验会员授权、商品推荐、优惠预算和折后毛利，再由 LLM 基于校验后的上下文生成营销建议。</p>
-            <p><b>验证证据：</b>研究论文包含 226 份有效问卷；Coffee 2.0 CI 记录为 72 项自动化测试、8 个固定离线评测案例通过。</p>
-            <p><b>项目边界：</b>独立原型，未接真实 CRM / POS，未执行真实触达或验证转化、复购及 ROI；离线评测不代表真实营销效果。</p>
+            <p><b>产品设计：</b>基于 TS 咖啡消费者研究建立 3 个体验维度、19 个测量条目；将反馈分析、证据分类与营销规则结合，由确定性规则校验授权、商品推荐、优惠预算和折后毛利，再由 LLM 基于校验后的上下文生成建议。</p>
+            <p><b>验证证据：</b>论文包含 226 份有效问卷；Coffee 2.0 CI 记录为 72 项自动化测试、8 个固定离线评测案例通过。</p>
+            <p><b>项目边界：</b>独立原型，使用合成数据，未接真实 CRM / POS，未验证真实转化、复购及 ROI。</p>
           </div>
-          <div class="project-tags"><span>消费者研究</span><span>证据分类</span><span>营销规则</span><span>规则 / LLM 分层</span></div>
-          <div class="project-foot"><span>研究洞察产品化 · 72 项测试通过 · 8 个固定离线评测通过</span><a href="cafe-engine.html">查看案例细节 ↗</a></div>
+          <div class="project-tags"><span>消费者研究</span><span>营销规则</span><span>规则 / LLM 分层</span><span>离线评测</span></div>
+          <div class="project-foot"><span>研究洞察产品化 · 72 项测试通过</span><a href="cafe-engine.html">查看案例细节 ↗</a></div>
         </article>
         <article class="project-card project-card-supporting">
-          <div class="project-card-top"><span class="project-type">真实业务场景 · AI 产品运营实践</span><span class="project-index">03 / 场景补充</span></div>
-          <h3><a href="ai-scrm.html">AI 医患沟通自动化 <span>↗</span></a></h3>
-          <p class="project-problem"><b>场景价值</b> 医患沟通自动化需要处理多类型服务诉求，并在信息质量、风险边界和人工服务衔接之间作出取舍。</p>
+          <div class="project-card-top"><span class="project-type">历史企业项目 · B 端产品综合能力</span><span class="project-index">04 / 企业软件</span></div>
+          <h3><a href="history-projects.html">企业软件产品：TMS / 智能计量 / CRM / 交易与渠道 <span>↗</span></a></h3>
+          <p class="project-problem"><b>能力证据</b> 从 CRM 实施、软件测试到 B 端产品工作，长期参与企业系统建设；重点项目涉及货主端、司机端小程序、PC 后台及刷卡设备与计量设备联动。</p>
           <div class="project-card-content-compact">
-            <p><b>项目定位：</b>作为真实业务场景实践补充，呈现医患沟通服务中的 AI 应用背景与场景复杂度。</p>
-            <p><b>个人职责边界：</b>目前可确认的个人经历以 AI 产品运营执行与效果分析为主；不将其包装为 Agent 架构设计或技术方案负责人。</p>
-            <p><b>结果口径：</b>暂不使用未经核实的准确率、效率提升或转化指标，具体项目交付以已确认材料为准。</p>
+            <p><b>代表决策：</b>设计采购与销售双任务的称重衔接：采购毛重 → 卸货后皮重 → 销售毛重，并复用第二次皮重作为销售任务皮重依据，避免重复称重。</p>
+            <p><b>综合业务域：</b>CRM 客户经营、商品与合同交易、层级经销商及销售人员管理；不同项目按实际负责 / 参与范围分层描述。</p>
+            <p><b>交付边界：</b>TMS 与智能计量产品已上线实际使用；未进行系统性量化效果评估。</p>
           </div>
-          <div class="project-tags"><span>医疗服务场景</span><span>AI 产品运营</span><span>场景分析</span><span>质量观察</span></div>
-          <div class="project-foot"><span>真实场景补充 · 不以原型测试代替业务成效</span><a href="ai-scrm.html">查看项目说明 ↗</a></div>
+          <div class="project-tags"><span>企业业务建模</span><span>多端产品</span><span>设备协同</span><span>系统测试</span><span>跨团队交付</span></div>
+          <div class="project-foot"><span>2014—2022 · 实施 / 测试 / B 端产品</span><a href="history-projects.html">查看项目档案 ↗</a></div>
+        </article>
+        <article class="project-card project-card-supporting">
+          <div class="project-card-top"><span class="project-type">真实业务场景补充</span><span class="project-index">05 / 延伸场景</span></div>
+          <h3><a href="ai-scrm.html">晖致医药 SCRM｜AI 医患沟通场景 <span>↗</span></a></h3>
+          <p class="project-problem"><b>项目定位</b> 保留真实医疗服务场景背景，但个人职责、交付物和业务结果尚不足以支持完整案例，因此不与水滴项目混写，也不包装为 Agent 架构设计成果。</p>
+          <div class="project-foot"><span>补充业务场景 · 个人交付边界待核实</span><a href="ai-scrm.html">查看项目说明 ↗</a></div>
         </article>
       </div>
     </section>
@@ -126,8 +142,8 @@
           <div class="experience-main"><h3>水滴</h3><span class="experience-date">2024.10—2024.12</span></div>
           <p class="experience-role">AI 产品运营</p>
           <div class="experience-content">
-            <p>参与医患沟通与健康管理场景自动化评估，整理人工测试样本，分析场景适配与回复问题；参与模型 / 方案比较、提示词、场景分类、回复规则及 AI + 人工协作 SOP 迭代，持续优化服务流程。</p>
-            <span class="experience-kind">能力沉淀：AI 场景拆解 · 样本评测 · Prompt 迭代 · 风险控制</span>
+            <p>围绕医患沟通与健康管理服务，参与场景梳理、自动化适配评估、样本分析和多模型 / 方案测试；基于线上反馈参与 Prompt、场景分类与回复规则迭代，并参与 AI 与人工客服协作、RAG / 转人工方案评估及问题复盘。</p>
+            <span class="experience-kind">能力沉淀：AI 场景拆解 · 样本评测 · Prompt 迭代 · 人机协作与风险分流</span>
           </div>
         </article>
         <article>
@@ -144,31 +160,6 @@
         <div><span class="education-label">本科</span><div class="education-heading"><h3>河北大学工商学院</h3><time>2010.09—2014.06</time></div><p>计算机科学与技术 · 英语六级</p></div>
       </div>
     </section>
-
-    <section class="portfolio-section philosophy-section" id="philosophy">
-      <div class="section-overline"><span>05 / 方法论与产品哲学</span><span>结构 · 细节 · 合一</span></div>
-      <h2 class="section-heading">业务建模、技术取舍与产品质量的一致性。</h2>
-      <p class="section-lead">以系统化方法组织复杂业务，以真实场景检验关键细节，以业务价值决定技术方案。</p>
-      <div class="philosophy-list">
-        <article><span class="philosophy-mark">01 / FRAME</span><div><h3>框架要漂亮：先让复杂性有秩序</h3><p>像故事结构与舞蹈编排一样，系统需要明确的目标、边界、节奏与职责。落到产品上，就是业务建模、任务拆解、数据与控制流、模块职责，以及规则、模型和人的分工。</p><small>业务架构 · 技术架构 · 工作流设计</small></div></article>
-        <article><span class="philosophy-mark">02 / DETAIL</span><div><h3>细节要动人：让系统在关键处表现出判断力</h3><p>一个追问、一条反馈、一次失败后的恢复、一个恰当的人工接管，都可能决定产品是否可靠、是否好用。细节不是装饰，而是系统面对真实情境时的行为。</p><small>交互设计 · 异常处理 · 体验与可靠性</small></div></article>
-        <article><span class="philosophy-mark">03 / FIT</span><div><h3>整体要合一：让技术与业务真正契合</h3><p>音乐不能脱离身体，技术也不能脱离业务。先理解用户要完成什么、组织有哪些约束、风险与成本在哪里，再决定使用规则、模型、检索、工具还是人工，而不是追逐技术名词。</p><small>业务适配 · 技术取舍 · 效果验证</small></div></article>
-      </div>
-      
-    </section>
-
-    <section class="portfolio-section" id="interests">
-      <div class="section-overline"><span>06 / 研究与兴趣</span><span>长期探索</span></div>
-      <h2 class="section-heading">研究与兴趣</h2>
-      <div class="interest-grid">
-        <article><span class="interest-code">01 / AI & MAKING</span><h3>AI 应用与独立创造</h3><p>AI 应用实践：通过咖啡营销与酒旅服务项目验证业务建模、规则设计和质量评测。</p></article>
-        <article><span class="interest-code">02 / PEOPLE & SYSTEMS</span><h3>历史、文学与故事</h3><p>历史、文学与组织研究：关注人物决策、制度约束与组织行为。</p></article>
-        <article><span class="interest-code">03 / BODY & EXPRESSION</span><h3>舞蹈与身体表达</h3><p>舞蹈与身体表达：关注节奏、空间、力度及结构与表达的关系。</p></article>
-      </div>
-      
-    </section>
-
-    
 
     <footer class="portfolio-footer">
   <small class="footer-brand">幽微处见</small>
