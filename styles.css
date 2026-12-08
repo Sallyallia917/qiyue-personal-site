@@ -4268,3 +4268,46 @@ body.portfolio-v2 .portfolio-main .resume-section > .resume-section-title{
     padding-bottom:17px!important;
   }
 }
+
+/* 2026-12-07: portfolio hierarchy and project-card readability */
+.portfolio-v2 .project-list-prioritized{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:16px}
+.portfolio-v2 .project-card-featured{grid-column:1/-1;padding:27px 28px 20px}
+.portfolio-v2 .project-card-content{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:24px;margin-top:16px;padding-top:15px;border-top:1px solid var(--pc-line)}
+.portfolio-v2 .project-card-column h4{margin:0 0 8px;color:#c8d6e5;font:500 11px/1.6 "Noto Serif SC",serif}
+.portfolio-v2 .project-decision-list{margin:0;padding-left:18px;color:#91a5bb;font-size:11px;line-height:1.9}
+.portfolio-v2 .project-decision-list li+li{margin-top:5px}
+.portfolio-v2 .project-card-evidence{padding-left:20px;border-left:1px solid var(--pc-line)}
+.portfolio-v2 .project-card-evidence p,.portfolio-v2 .project-card-content-compact p{margin:0;color:#91a5bb;font-size:11px;line-height:1.9}
+.portfolio-v2 .project-card-evidence p+p,.portfolio-v2 .project-card-content-compact p+p{margin-top:9px}
+.portfolio-v2 .project-card-content-compact{margin-top:12px}
+.portfolio-v2 .project-card-content-compact b{color:#c1cedc;font-weight:600}
+.portfolio-v2 .project-card-supporting{display:flex;flex-direction:column;min-width:0}
+.portfolio-v2 .project-card-supporting .project-foot{margin-top:auto}
+.portfolio-v2 .version-details{margin-top:12px;border-top:1px solid var(--pc-line);padding-top:10px}
+.portfolio-v2 .version-details summary{cursor:pointer;color:var(--pc-accent);font-size:12px;letter-spacing:.02em}
+.portfolio-v2 .version-details[open] summary{margin-bottom:12px}
+.portfolio-v2 .resume-project-grid{align-items:stretch;gap:13px}
+.portfolio-v2 .resume-project-ees,.portfolio-v2 .resume-project-history{grid-column:1/-1}
+.portfolio-v2 .resume-project-core ul{padding-left:18px}
+.portfolio-v2 .resume-project-core li{margin:4px 0;line-height:1.72}
+.portfolio-v2 .resume-project-evidence{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.portfolio-v2 .resume-project-evidence b{width:100%}
+.portfolio-v2 .resume-project-evidence strong{font-size:17px;color:var(--pc-accent)}
+.portfolio-v2 .resume-project-history{border-top:1px solid #d9d4cb;padding-top:15px}
+.portfolio-v2 .skill-row p{max-width:78ch}
+@media(max-width:760px){
+ .portfolio-v2 .project-list-prioritized{grid-template-columns:minmax(0,1fr)}
+ .portfolio-v2 .project-card-featured{grid-column:auto;padding:19px 16px 15px}
+ .portfolio-v2 .project-card-content{grid-template-columns:minmax(0,1fr);gap:13px}
+ .portfolio-v2 .project-card-evidence{padding-left:0;border-left:0}
+ .portfolio-v2 .resume-project-ees,.portfolio-v2 .resume-project-history{grid-column:auto}
+}
+@media print{.portfolio-v2 .resume-project{break-inside:avoid;page-break-inside:avoid}.portfolio-v2 .version-details{display:none}}
+
+/* 2026-12-07: resume toolset and concise supporting case hierarchy */
+.portfolio-v2 .resume-evidence-note{margin-top:14px;padding-top:12px;border-top:1px solid #e0dcd4;font:400 11px/1.9 "Noto Serif SC",serif;color:#706d73}
+.portfolio-v2 .resume-evidence-note{margin-top:10px!important;padding-top:0!important;border-top:0!important}
+.portfolio-v2 .resume-evidence-note b{color:#4d4653;font-weight:600}
+.portfolio-v2 .version-details{margin-top:12px;border-top:1px solid var(--pc-line);padding-top:10px}
+.portfolio-v2 .version-details summary{cursor:pointer;color:var(--pc-accent);font-size:12px;letter-spacing:.02em}
+.portfolio-v2 .version-details[open] summary{margin-bottom:12px}
