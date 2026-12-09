@@ -4311,3 +4311,28 @@ body.portfolio-v2 .portfolio-main .resume-section > .resume-section-title{
 .portfolio-v2 .version-details{margin-top:12px;border-top:1px solid var(--pc-line);padding-top:10px}
 .portfolio-v2 .version-details summary{cursor:pointer;color:var(--pc-accent);font-size:12px;letter-spacing:.02em}
 .portfolio-v2 .version-details[open] summary{margin-bottom:12px}
+
+
+/* 2026-12-08 — Resume work/practice cards: match project-card hover feedback. */
+@media screen{
+  .portfolio-subpage .resume-experience-section .resume-experience-list{gap:12px!important}
+  .portfolio-subpage .resume-experience-section .resume-entry{
+    box-sizing:border-box!important;
+    padding:15px 17px!important;
+    border:1px solid rgba(112,96,145,.22)!important;
+    border-radius:5px!important;
+    background:#f3f1f8!important;
+    box-shadow:0 2px 8px rgba(74,62,104,.035)!important;
+    transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease!important;
+  }
+  .portfolio-subpage .resume-experience-section .resume-entry:hover{
+    transform:translateY(-2px)!important;
+    border-color:rgba(81,64,200,.52)!important;
+    background:#fff!important;
+    box-shadow:0 16px 36px rgba(67,62,166,.14)!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .portfolio-subpage .resume-experience-section .resume-entry{transition:none!important}
+  .portfolio-subpage .resume-experience-section .resume-entry:hover{transform:none!important}
+}
