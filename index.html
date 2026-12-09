@@ -19,9 +19,7 @@
       <div class="sidebar-profile-row">
         <h1>李七月</h1>
       </div>
-      <div class="sidebar-contact sidebar-contact-inline" aria-label="联系方式">
-        <span>电话：待补充</span><span>邮箱：待补充</span>
-      </div>
+      
       <p class="sidebar-summary">从企业业务流程与系统建设出发，关注 AI 如何进入真实任务：明确数据、权限与规则边界，设计人机协作流程，并用真实场景验证产品行为。</p>
       <p class="sidebar-research">持续研究：历史与组织、商业与人性，以及技术如何影响人的选择与协作。</p>
     </div>
@@ -31,7 +29,7 @@
 <a href="index.html#projects"><span></span>核心项目</a>
 <a href="index.html#experience"><span></span>经历与教育</a>
 </nav>
-<div class="sidebar-bottom"><a class="portfolio-brand portfolio-brand-bottom" href="index.html">幽微处见</a></div></aside>
+<div class="sidebar-bottom"><a class="portfolio-brand portfolio-brand-bottom" href="index.html">幽微处见</a><a class="workbench-entry" href="portfolio-workbench/index.html">编辑作品集内容 ↗</a></div></aside>
 
   <main class="portfolio-main" id="top">
     <section class="portfolio-section intro-section" id="about">
@@ -64,7 +62,33 @@
       <div class="section-overline"><span>03</span><span>业务问题 · 产品决策 · 可验证证据</span></div>
       <div class="project-list project-list-prioritized">
         <article class="project-card project-card-featured">
-          <div class="project-card-top"><span class="project-index">01 / 企业项目</span></div>
+          <div class="project-card-top"><span class="project-index">01 / AI 应用原型</span></div>
+          <h3><a href="ees-agent.html">EES 酒旅服务业务流程 Agent <span>↗</span></a></h3>
+          <p class="project-problem"><b>业务问题</b> 住客请求横跨公共知识、个人订单、现场服务、退款与安全风险；多个岗位可能共同处理一个问题，AI 回复不能替代业务执行和结果确认。</p>
+          <div class="project-card-content-compact">
+            <p><b>关键设计：</b>建立 Order / Ticket / Task 分层，设计 Task 独立状态机、人工确认、退款核验与协商跟进，以及同订单同问题永久复用工单的去重机制。</p>
+            <p><b>验证证据：</b>197 项自动化测试通过；历史数据迁移保留 8 Ticket、3 Task、10 Event，永久唯一索引建立，外键检查无错误。</p>
+            <p><b>项目边界：</b>模拟订单与本地 SQLite 原型；未接真实 PMS / OTA / CRM，不执行真实退款、派单或开票；员工端操作 UI 尚待端到端验收。</p>
+          </div>
+          <div class="project-tags"><span>领域建模</span><span>Agent / Workflow</span><span>规则治理</span><span>人机协作</span><span>自动化测试</span></div>
+          <div class="project-foot"><a href="ees-agent.html">查看详情 ↗</a></div>
+        </article>
+
+        <article class="project-card project-card-supporting">
+          <div class="project-card-top"><span class="project-index">02 / AI 营销应用</span></div>
+          <h3><a href="cafe-engine.html">Coffee Growth Engine <span>↗</span></a></h3>
+          <p class="project-problem"><b>业务问题</b> 如何把消费者满意度研究与顾客反馈转化为可追溯的体验分析和会员经营决策，而不是直接把所有问题导向优惠券。</p>
+          <div class="project-card-content-compact">
+            <p><b>产品设计：</b>基于 TS 咖啡消费者研究建立 3 个体验维度、19 个测量条目；将反馈分析、证据分类与营销规则结合，由确定性规则校验授权、商品推荐、优惠预算和折后毛利，再由 LLM 基于校验后的上下文生成建议。</p>
+            <p><b>验证证据：</b>论文包含 226 份有效问卷；Coffee 2.0 CI 记录为 72 项自动化测试、8 个固定离线评测案例通过。</p>
+            <p><b>项目边界：</b>独立原型，使用合成数据，未接真实 CRM / POS，未验证真实转化、复购及 ROI。</p>
+          </div>
+          <div class="project-tags"><span>消费者研究</span><span>营销规则</span><span>规则 / LLM 分层</span><span>离线评测</span></div>
+          <div class="project-foot"><a href="cafe-engine.html">查看详情 ↗</a></div>
+        </article>
+        
+        <article class="project-card project-card-supporting">
+          <div class="project-card-top"><span class="project-index">03 / 企业项目经历</span></div>
           <h3><a href="waterdrop.html">水滴｜医患沟通与健康管理 AI 服务 <span>↗</span></a></h3>
           <p class="project-problem"><b>业务问题</b> 医患服务包含健康打卡、科普问答、挂号、购药、复诊等多类型诉求；需要判断哪些场景适合 AI 自动回复，哪些需要 FAQ、医生工单或人工客服协同。</p>
           <div class="project-card-content"><div class="project-card-column"><h4>个人工作</h4><ul class="project-decision-list">
@@ -77,32 +101,6 @@
           </div></div>
           <div class="project-tags"><span>场景拆解与分类</span><span>样本评测</span><span>Prompt 迭代</span><span>人机协作</span><span>风险分流</span></div>
           <div class="project-foot"><a href="waterdrop.html">查看详情 ↗</a></div>
-        </article>
-
-        <article class="project-card project-card-supporting">
-          <div class="project-card-top"><span class="project-index">02 / AI 产品设计</span></div>
-          <h3><a href="ees-agent.html">EES 酒旅服务业务流程 Agent <span>↗</span></a></h3>
-          <p class="project-problem"><b>业务问题</b> 住客请求横跨公共知识、个人订单、现场服务、退款与安全风险；多个岗位可能共同处理一个问题，AI 回复不能替代业务执行和结果确认。</p>
-          <div class="project-card-content-compact">
-            <p><b>关键设计：</b>建立 Order / Ticket / Task 分层，设计 Task 独立状态机、人工确认、退款核验与协商跟进，以及同订单同问题永久复用工单的去重机制。</p>
-            <p><b>验证证据：</b>197 项自动化测试通过；历史数据迁移保留 8 Ticket、3 Task、10 Event，永久唯一索引建立，外键检查无错误。</p>
-            <p><b>项目边界：</b>模拟订单与本地 SQLite 原型；未接真实 PMS / OTA / CRM，不执行真实退款、派单或开票；员工端操作 UI 尚待端到端验收。</p>
-          </div>
-          <div class="project-tags"><span>领域建模</span><span>Agent / Workflow</span><span>规则治理</span><span>人机协作</span><span>自动化测试</span></div>
-          <div class="project-foot"><a href="ees-agent.html">查看详情 ↗</a></div>
-        </article>
-        
-        <article class="project-card project-card-supporting">
-          <div class="project-card-top"><span class="project-index">03 / AI 营销应用</span></div>
-          <h3><a href="cafe-engine.html">Coffee Growth Engine <span>↗</span></a></h3>
-          <p class="project-problem"><b>业务问题</b> 如何把消费者满意度研究与顾客反馈转化为可追溯的体验分析和会员经营决策，而不是直接把所有问题导向优惠券。</p>
-          <div class="project-card-content-compact">
-            <p><b>产品设计：</b>基于 TS 咖啡消费者研究建立 3 个体验维度、19 个测量条目；将反馈分析、证据分类与营销规则结合，由确定性规则校验授权、商品推荐、优惠预算和折后毛利，再由 LLM 基于校验后的上下文生成建议。</p>
-            <p><b>验证证据：</b>论文包含 226 份有效问卷；Coffee 2.0 CI 记录为 72 项自动化测试、8 个固定离线评测案例通过。</p>
-            <p><b>项目边界：</b>独立原型，使用合成数据，未接真实 CRM / POS，未验证真实转化、复购及 ROI。</p>
-          </div>
-          <div class="project-tags"><span>消费者研究</span><span>营销规则</span><span>规则 / LLM 分层</span><span>离线评测</span></div>
-          <div class="project-foot"><a href="cafe-engine.html">查看详情 ↗</a></div>
         </article>
         <article class="project-card project-card-supporting">
           <div class="project-card-top"><span class="project-index">04 / 企业软件</span></div>

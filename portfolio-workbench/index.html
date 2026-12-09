@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>个人作品集内容与布局工作台 · 初稿</title>
+<title>个人作品集编辑工作台｜幽微处见</title>
 <style>
 :root{--ink:#272536;--muted:#777486;--line:#e7e3ec;--paper:#fbfaf8;--accent:#7562a5;--pale:#f1edf7;--blue:#eaf0f5}
 *{box-sizing:border-box}body{margin:0;background:#f2f0f4;color:var(--ink);font:14px/1.65 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
@@ -29,10 +29,10 @@ h2{font-size:16px;margin:20px 0 10px}h3{font-size:14px;margin:14px 0 6px}
 @media(max-width:900px){.shell{grid-template-columns:1fr}.editor{max-height:none;border-right:0;border-bottom:1px solid var(--line)}.preview-wrap{padding:12px}.preview{padding:22px}.cards,.preview.tiles .cards{grid-template-columns:1fr}.top{position:static}}
 </style></head>
 <body>
-<header class="top"><div><strong>作品集内容与布局工作台</strong><br><small>独立预览 · 不会修改或发布正式网站</small></div><div class="toolbar"><button id="reset">恢复初始内容</button><button id="export" class="primary">导出当前内容 JSON</button></div></header>
+<header class="top"><div><strong>作品集编辑工作台</strong><br><small>编辑内容 · 即时预览 · 导入 / 导出 JSON</small></div><div class="toolbar"><a href="../index.html">查看正式网站 ↗</a><button id="import">导入 JSON</button><input id="importFile" type="file" accept="application/json,.json" hidden><button id="reset">恢复初始内容</button><button id="export" class="primary">导出当前内容 JSON</button></div></header>
 <div class="shell">
 <aside class="editor">
-<div class="hint">左侧编辑内容，右侧即时预览。可调整项目顺序与页面密度；导出 JSON 后即可作为后续网站的统一内容源。</div>
+<div class="hint">左侧修改职业定位和项目内容，右侧即时预览；项目可上下移动，布局可切换。完成后导出 JSON 留存。当前工作台用于内容整理与预览，不会自动发布正式网站。</div>
 <h2>01 / 职业定位</h2>
 <div class="field"><label>主标题</label><input data-path="positioning.title"></div>
 <div class="field"><label>副标题 / 能力方向</label><input data-path="positioning.subtitle"></div>
@@ -158,6 +158,7 @@ const initial = {
     "联系方式未提供；本科入学月份未确认，因此只写已确认的毕业年份 2014。"
   ]
 }
+initial.projects.sort((a,b)=>({ees:0,coffee:1,waterdrop:2,tms:3,enterprise:4}[a.id]??99)-({ees:0,coffee:1,waterdrop:2,tms:3,enterprise:4}[b.id]??99));
 let data = JSON.parse(JSON.stringify(initial));
 let layout = "compact";
 const $ = s => document.querySelector(s);
@@ -189,6 +190,8 @@ function render(){
 }
 document.querySelectorAll("[data-layout]").forEach(b=>b.addEventListener("click",()=>{layout=b.dataset.layout;document.querySelectorAll("[data-layout]").forEach(x=>x.classList.toggle("active",x===b));render()}));
 $("#projectsTitle").addEventListener("input",render);$("#note").addEventListener("input",render);
+$("#import").addEventListener("click",()=>$("#importFile").click());
+$("#importFile").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const parsed=JSON.parse(await f.text());if(!parsed.positioning||!Array.isArray(parsed.projects))throw new Error("JSON 缺少 positioning 或 projects 字段");data=parsed;fields();render();$("#status").textContent="已导入内容 JSON，可继续编辑并预览。";}catch(err){$("#status").textContent="导入失败："+err.message;}e.target.value="";});
 $("#export").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="portfolio-content-edited.json";a.click();URL.revokeObjectURL(a.href);$("#status").textContent="已导出 JSON。正式网站尚未改变。"});
 $("#reset").addEventListener("click",()=>{data=JSON.parse(JSON.stringify(initial));fields();render();$("#status").textContent="已恢复初始底稿。"});
 fields();render();
