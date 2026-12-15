@@ -989,3 +989,29 @@ body.portfolio-v2 {
  .resume-position-tags span{border-color:#c8c8d2!important;color:#555!important}
  .resume-project-core{background:#f7f6fa!important}
 }
+
+
+/* 2026-12-15 — Research, articles and Qiming Growth content page. */
+.content-page{max-width:1120px;margin:0 auto;padding:34px 0 70px}
+.content-page .content-kicker{font:500 10px/1.6 "DM Mono",monospace;letter-spacing:.12em;color:var(--pc-muted)}
+.content-page .content-hero{padding:20px 0 34px;border-bottom:1px solid var(--pc-line)}
+.content-page .content-hero h1{margin:12px 0;font:500 clamp(30px,4vw,46px)/1.35 "Noto Serif SC",serif}
+.content-page .content-hero h1 em{font-style:normal;color:var(--pc-accent)}
+.content-page .content-hero p{max-width:760px;color:var(--pc-muted);font-size:13px;line-height:2}
+.content-page .content-section{padding:34px 0;border-bottom:1px solid var(--pc-line)}
+.content-page .content-section-head{display:flex;justify-content:space-between;align-items:baseline;gap:18px;margin-bottom:18px}
+.content-page .content-section-head h2{font:500 22px/1.5 "Noto Serif SC",serif}
+.content-page .content-section-head span{color:var(--pc-muted);font:400 9px "DM Mono",monospace;letter-spacing:.1em}
+.content-page .content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.content-page .content-card{padding:18px 20px;border:1px solid var(--pc-line);background:rgba(255,255,255,.36)}
+.content-page .content-card h3{margin:0 0 8px;font:500 15px/1.6 "Noto Serif SC",serif}
+.content-page .content-card p,.content-page .content-card li{color:var(--pc-muted);font-size:12px;line-height:1.9}
+.content-page .content-card ul{margin:8px 0 0;padding-left:18px}
+.content-page .content-empty{padding:22px 0;color:var(--pc-muted);font-size:12px;line-height:1.9}
+.content-page .content-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.content-page .content-tags span{padding:4px 8px;border:1px solid var(--pc-line);color:var(--pc-muted);font-size:10px}
+.content-page .service-meta{display:flex;flex-wrap:wrap;gap:9px 20px;margin:16px 0;color:var(--pc-accent);font:500 11px/1.7 "DM Mono",monospace}
+.content-page .service-description{max-width:820px;color:var(--pc-ink-soft);font-size:13px;line-height:2}
+.content-page .booking-note{margin-top:18px;padding:15px 17px;border-left:2px solid var(--pc-accent);background:rgba(126,101,190,.055);color:var(--pc-muted);font-size:12px;line-height:1.9}
+.content-page .content-back{display:inline-block;margin-top:24px;color:var(--pc-accent);font-size:12px}
+@media(max-width:760px){.content-page{padding:24px 0 48px}.content-page .content-grid{grid-template-columns:1fr}.content-page .content-section-head{align-items:flex-start;flex-direction:column;gap:4px}}
