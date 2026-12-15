@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10-enterprise-ai-positioning",
+  "version": "2026-12-15-site-content-v2",
   "positioning": {
     "title": "AI 应用产品经理",
     "subtitle": "企业服务 · 客户服务 · 业务流程智能化",
@@ -140,7 +140,11 @@
     "EES 与 Coffee 均为独立原型，不代表已接入真实企业系统或产生真实业务 ROI；展示时区分自动化测试、离线评测、数据迁移核验和 UI 端到端验收。",
     "水滴约 300 条为线上人工样本整理与分析规模，不代表模型准确率或业务效果；按 AI 产品运营与效果分析职责呈现。",
     "TMS 已上线实际使用，但没有系统性量化效果评估；不报告未经验证的效率提升或成本节约比例。",
-    "联系方式未提供；学历本科仅写已确认的毕业年份 2014。"
+    "联系方式未提供；学历本科仅写已确认的毕业年份 2014。",
+    "研究、文章、社交账号与启明成长服务采用独立数据模块；研究主题不等同于已发表文章。",
+    "启明成长已确认：单次 60 分钟；试运营价格区间 299–399 元；账号补齐前仅展示预约说明，不开放预约入口。",
+    "社交账号 URL 暂为空值，前端不得生成空链接或虚构账号地址；预约状态 not_open 时不得显示可点击预约 CTA。",
+    "咨询交付物尚未确认，公开页面不承诺诊断报告、行动计划等具体交付物。"
   ],
   "capability_evidence": {
     "product_methods": [
@@ -162,5 +166,96 @@
     ],
     "technical_boundary": "具备 AI 应用原型开发与数据分析实践，不以模型训练或生产级基础设施开发作为个人能力定位。",
     "professional_learning": "Salesforce Trailhead · Ranger 等级（非 Salesforce 认证）"
-  }
+  },
+  "research": {
+    "section_title": "持续研究",
+    "description": "围绕人的认知与决策、组织演化、商业与消费者，以及 AI 对工作与协作方式的影响开展持续研究。",
+    "topics": [
+      {
+        "id": "human-decision",
+        "title": "人与决策",
+        "summary": "认知、情绪、行为模式与选择机制。"
+      },
+      {
+        "id": "history-organization",
+        "title": "历史与组织",
+        "summary": "从历史情境观察组织形成、权力关系、制度变化与个体选择。"
+      },
+      {
+        "id": "business-consumer",
+        "title": "商业与消费者",
+        "summary": "消费者洞察、体验评价、服务设计与经营决策。"
+      },
+      {
+        "id": "ai-organization",
+        "title": "AI 与组织",
+        "summary": "AI 如何改变任务分工、组织协作、判断责任与工作流程。"
+      }
+    ],
+    "status": "ongoing"
+  },
+  "articles": {
+    "categories": [
+      "human-decision",
+      "history-organization",
+      "ai-organization",
+      "business-consumer"
+    ],
+    "items": [],
+    "empty_state": "文章栏目已建立，公开文章内容待补充。研究主题不等同于已发表文章。",
+    "status": "ready_for_content"
+  },
+  "social_links": [
+    {
+      "platform": "小红书",
+      "url": null,
+      "status": "pending",
+      "visible": true
+    },
+    {
+      "platform": "微信公众号",
+      "url": null,
+      "status": "pending",
+      "visible": true
+    },
+    {
+      "platform": "知乎",
+      "url": null,
+      "status": "pending",
+      "visible": true
+    }
+  ],
+  "services": [
+    {
+      "id": "qiming-personal-growth-diagnosis",
+      "brand": "启明成长",
+      "tagline": "理解自己，重新组织成长。",
+      "positioning": "系统型个人成长顾问",
+      "service_name": "个人成长系统诊断",
+      "description": "围绕个人当前处境与发展目标，梳理认知、情绪、行为模式及反复出现的现实困难，帮助形成更清晰的问题结构与下一步行动方向。",
+      "audience": [
+        "希望理解自身认知、情绪与行为模式的人",
+        "在职业发展或个人成长中遇到反复卡点的人",
+        "希望把自我认识转化为可执行行动的人"
+      ],
+      "duration_minutes": 60,
+      "pricing": {
+        "currency": "CNY",
+        "min": 299,
+        "max": 399,
+        "unit": "per_session",
+        "status": "pilot_range"
+      },
+      "booking": {
+        "status": "not_open",
+        "method": "账号补齐后开放预约",
+        "instructions": "预约功能暂未开放。小红书、微信公众号及知乎账号信息补齐后，将在此更新正式预约入口；开放前不收集预约信息。",
+        "url": null
+      },
+      "deliverables_status": "to_be_confirmed_before_booking",
+      "scope_note": "具体讨论范围与交付形式将在预约开放前进一步明确。",
+      "disclaimer": "本服务属于个人成长与自我管理咨询，不提供心理诊断、心理治疗或医疗服务。",
+      "visibility": "public"
+    }
+  ]
 }
