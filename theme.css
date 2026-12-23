@@ -1003,3 +1003,24 @@ body.portfolio-v2 {
  .portfolio-v2 .resume-project{break-inside:avoid!important;page-break-inside:avoid!important;}
  .portfolio-v2 .resume-page-v2 .resume-project-core li{margin:0!important;}
 }
+
+/* 2026-12-23: concise two-page resume layout */
+.portfolio-v2 .resume-project-grid-compact{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.portfolio-v2 .resume-project-grid-compact .resume-project{padding:10px 12px;}
+.portfolio-v2 .resume-project-grid-compact .resume-project p{margin:5px 0;font-size:12px;line-height:1.65;}
+.portfolio-v2 .resume-project-grid-compact .resume-project-boundary{font-size:10px;line-height:1.5;color:#716b78;}
+@media(max-width:760px){.portfolio-v2 .resume-project-grid-compact{grid-template-columns:1fr;}}
+@media print{
+ @page{size:A4;margin:9mm 10mm;}
+ .portfolio-v2 .resume-page-v2{font-size:8pt!important;line-height:1.25!important;}
+ .portfolio-v2 .resume-page-v2 .resume-name-line{font-size:18pt!important;}
+ .portfolio-v2 .resume-page-v2 .resume-summary{font-size:8pt!important;line-height:1.25!important;}
+ .portfolio-v2 .resume-page-v2 .resume-section{margin-top:4px!important;}
+ .portfolio-v2 .resume-project-grid-compact{grid-template-columns:1fr 1fr!important;gap:4px!important;}
+ .portfolio-v2 .resume-project-grid-compact .resume-project{padding:4px 5px!important;}
+ .portfolio-v2 .resume-project-grid-compact .resume-project p{font-size:7.2pt!important;line-height:1.2!important;margin:2px 0!important;}
+ .portfolio-v2 .resume-project-grid-compact .resume-project-boundary{font-size:6.6pt!important;}
+ .portfolio-v2 .resume-experience-list .resume-entry{padding:4px 5px!important;}
+ .portfolio-v2 .resume-experience-list .resume-entry-content{font-size:7.5pt!important;}
+ .portfolio-v2 .resume-experience-list .resume-entry-content li{font-size:7.5pt!important;}
+}
