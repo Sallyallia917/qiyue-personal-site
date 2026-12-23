@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>李七月｜AI 应用产品经理 · 企业服务 · 营销服务 · 业务流程 Agent</title><meta name="description" content="AI 应用产品经理，具备 AI 产品运营、独立 AI 营销服务项目设计、供应链产品、软件测试与 CRM 实施顾问经历，聚焦企业服务、营销服务及业务流程 Agent。">
+<title>李七月 - AI 产品经理 - 上海 / 杭州 / 北京</title><meta name="description" content="李七月｜AI 产品经理。8 年企业软件经验，营销服务研究与独立 AI 应用实践，意向城市上海、杭州、北京。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261207-1"><link rel="stylesheet" href="theme.css">
@@ -34,34 +34,12 @@
 <article><h3>工程协同与质量管理</h3><p>将产品规则转化为接口、数据结构、测试案例和验收标准；通过原型、自动化测试、离线评测、错误归因与回归验证产品行为。</p></article>
 </div>
 </section>
-<section class="resume-section resume-projects-section"><div class="resume-section-title"><span>02</span><h2>代表项目</h2></div><div class="resume-project-grid">
-<article class="resume-project resume-project-ees"><div class="resume-project-head"><h3><a href="ees-agent.html">EES 酒旅服务业务流程 Agent ↗</a></h3><span class="resume-tag">独立产品设计与原型开发</span></div>
-<p><b>业务问题：</b>住客请求横跨知识咨询、订单核验、现场服务、退款与安全风险；同一问题可能涉及多个岗位，需明确任务责任、状态与结果确认。</p>
-<div class="resume-project-core"><b>关键产品设计</b><ul>
-<li><b>领域建模：</b>建立 Order / Ticket / Task 分层模型，一张 Ticket 可关联多个 Task，分别承载不同岗位的处理动作。</li>
-<li><b>流程机制：</b>设计 Task 独立状态流转，区分任务执行完成与住客问题解决；全部 Task 完成后 Ticket 仍需人工确认。</li>
-<li><b>可靠性治理：</b>同一订单、同一 issue_type 永久复用原 Ticket；历史重复关系保留，未启动重复 Task 取消并追加审计。</li>
-<li><b>人机协作：</b>退款先核验，住客不认可结果时再创建协商跟进 Task；模型不直接授予权限或执行交易。</li>
-</ul></div>
-<div class="resume-project-evidence"><b>验证证据</b><span><strong>162</strong> 项自动化测试通过</span><span>8 张 Ticket / 3 个 Task / 10 条 Task Event 迁移核验通过</span><span>永久唯一索引建立 · 外键检查无错误</span></div>
-<p class="resume-project-boundary"><b>原型边界：</b>模拟订单 + 本地 SQLite；员工端 Task 操作 UI 端到端验收进行中；未接真实 PMS / OTA / CRM，不执行真实退款、派单或开票。</p><div class="resume-core-tags"><span>PRD / 需求说明</span><span>流程与状态建模</span><span>Python</span><span>Streamlit</span><span>SQLite / SQL</span><span>Git / GitHub</span><span>LLM API</span><span>RAG</span><span>自动化测试</span><span>场景验收</span></div><a class="resume-detail-link" href="ees-agent.html">查看详情 ↗</a></article>
-<article class="resume-project resume-project-cafe"><div class="resume-project-head"><h3><a href="cafe-engine.html">Coffee Growth Engine｜消费者体验分析与营销决策 ↗</a></h3><span class="resume-tag">独立应用原型 · 研究驱动产品</span></div>
-<p><b>业务问题：</b>将消费者满意度研究和门店服务反馈转化为可追溯的体验分析与会员经营决策依据。</p>
-<p><b>产品设计：</b>基于 TS 咖啡消费者研究建立 3 个体验维度、19 个测量条目；结合反馈数据分析、证据分类和营销规则，校验会员授权、商品推荐、优惠预算及折后毛利，再由 LLM 基于校验后的上下文生成建议。</p>
-<p><b>验证证据：</b>研究论文包含 226 份有效问卷；Coffee 2.0 CI 记录为 72 项自动化测试、8 个固定离线评测案例通过。</p>
-<p><b>项目边界：</b>独立原型，未接真实 CRM / POS，未执行真实触达或验证转化、复购及 ROI。</p><div class="resume-core-tags"><span>消费者研究</span><span>SPSS</span><span>Python</span><span>Streamlit</span><span>CSV 数据分析</span><span>LLM API</span></div><a class="resume-detail-link" href="cafe-engine.html">查看详情 ↗</a></article>
-<article class="resume-project resume-project-waterdrop"><div class="resume-project-head"><h3><a href="waterdrop.html">水滴｜医患沟通与健康管理 AI 服务 ↗</a></h3><span class="resume-tag">企业项目 · AI 产品运营</span></div>
-<p><b>业务场景：</b>围绕医患沟通与健康管理服务，评估不同用户诉求与服务任务的 AI 适配性，观察线上服务样本中的识别与回复问题。</p>
-<div class="resume-project-core"><b>个人工作</b><ul><li>参与医患沟通与健康管理场景梳理，观察不同服务诉求的自动化适配情况。</li><li>整理并分析约 300 条线上人工样本，参与模型 / AI 方案比较与效果观察。</li><li>围绕样本中暴露的问题参与运营执行、问题归纳及相关方案迭代工作。</li></ul></div>
-<div class="resume-project-evidence"><b>可核实证据</b><span><strong>约 300 条</strong>线上人工样本整理与分析</span><span>2024.10—2024.12 · AI 产品运营</span></div>
-<p class="resume-project-boundary"><b>结果边界：</b>现有材料不足以支持准确率、效率提升、成本节约或转化增长等量化结论；本项目定位为企业真实业务中的 AI 产品运营实践，不表述为本人独立负责 Agent 架构。</p><div class="resume-core-tags"><span>需求分析</span><span>AI 产品运营</span><span>样本分析</span><span>场景评估</span></div><a class="resume-detail-link" href="waterdrop.html">查看详情 ↗</a></article>
-
-<article class="resume-project resume-project-history"><div class="resume-project-head"><h3><a href="history-projects.html">企业软件与 B 端产品复合经历 ↗</a></h3><span class="resume-tag">2014—2022 · 实施 / 测试 / 产品</span></div>
-<p><b>产品范围：</b>独立负责主要产品模块及关键方案，涉及 TMS 货主端、司机端小程序与 PC 后台，覆盖货运计划、承运、车辆执行、运输合同、出入场、装卸货、计量与结算；另负责过层级经销商体系、内部虚拟产品分销工具和销售人员管理相关工作。</p>
-<p><b>智能计量代表实践：</b>刷卡设备与计量设备对接，按运输计划中的装卸货信息动态生成采购、销售或装卸货双任务。单任务按采购“毛重→皮重”、销售“皮重→毛重”完成两次称重；双任务先采购卸货、再销售装货，采用“采购毛重→卸货后皮重→销售毛重”三次称重，并将第二次皮重同时作为销售任务皮重依据，复用计量数据、避免重复称重。异常任务由系统记录，人工处理后续办。产品已上线实际使用，未进行系统性量化评估。</p>
-<p><b>复合能力：</b>结合 CRM 实施、软件测试与 B 端产品设计经历，具备业务流程梳理、系统规则验证、多端产品设计、设备协同和跨部门交付经验。</p><div class="resume-core-tags"><span>CRM 实施</span><span>供应链产品</span><span>跨团队协作</span><span>测试用例设计</span><span>UAT / 场景验收</span><span>Salesforce Trailhead · Ranger（非认证）</span></div><a class="resume-detail-link" href="history-projects.html">查看详情 ↗</a></article>
+<section class="resume-section resume-projects-section"><div class="resume-section-title"><span>02</span><h2>代表项目</h2></div><div class="resume-project-grid resume-project-grid-compact">
+<article class="resume-project"><div class="resume-project-head"><h3><a href="ees-agent.html">EES 酒旅服务业务流程 Agent ↗</a></h3><span class="resume-tag">独立原型</span></div><p>围绕订单、工单与任务建立分层领域模型，设计任务状态、重复工单治理、退款核验与人工确认机制。</p><p><b>工程证据：</b>162 项自动化测试通过；8 张 Ticket / 3 个 Task / 10 条 Task Event 迁移核验通过。</p><p class="resume-project-boundary">原型边界：模拟订单 + 本地 SQLite；未接真实 PMS / OTA / CRM，不执行真实退款、派单或开票。</p></article>
+<article class="resume-project"><div class="resume-project-head"><h3><a href="cafe-engine.html">Coffee Growth Engine｜消费者体验与营销决策 ↗</a></h3><span class="resume-tag">独立原型</span></div><p>以 226 份有效问卷研究为基础，构建 3 个体验维度、19 个测量条目；结合反馈分析与营销规则，校验授权、推荐、优惠预算及折后毛利。</p><p><b>工程证据：</b>72 项自动化测试 + 8 个固定离线评测案例通过。</p><p class="resume-project-boundary">原型边界：合成数据；未接真实 CRM / POS，无真实转化、复购或 ROI 结果。</p></article>
+<article class="resume-project"><div class="resume-project-head"><h3><a href="waterdrop.html">水滴｜医患沟通与健康管理 AI 服务 ↗</a></h3><span class="resume-tag">企业项目 · AI 产品运营</span></div><p>参与场景梳理、约 300 条线上人工样本整理与分析、AI 方案比较、Prompt / 规则迭代及人工客服协作流程观察。</p><p class="resume-project-boundary">职责边界：参与 / 协作；不支持准确率、效率、成本或转化等量化结论。</p></article>
+<article class="resume-project"><div class="resume-project-head"><h3><a href="history-projects.html">企业软件与 B 端产品复合经历 ↗</a></h3><span class="resume-tag">2014.07—2022.08</span></div><p>CRM 实施、软件测试与 B 端产品工作；负责 TMS 货主端、司机端小程序及 PC 后台主要模块，参与智能计量设备联动、采购 / 销售双任务称重流程及异常续办设计。</p><p class="resume-project-boundary">交付边界：TMS 与智能计量已上线实际使用；未开展系统性量化效果评估。</p></article>
 </div></section>
-
 <section class="resume-section resume-experience-section"><div class="resume-section-title"><span>03</span><h2>工作与实践经历</h2></div><div class="resume-experience-list">
 <article class="resume-entry"><div class="resume-entry-layout"><div class="resume-entry-meta"><h3>独立 AI 产品实践与一线业务研究</h3><p>EES / Coffee 原型设计与验证 · 一线服务观察 · 消费者研究</p><span class="resume-entry-date">2025.01—至今</span></div><div class="resume-entry-content"><ul><li>独立设计并迭代 EES 酒旅服务 Agent 与 Coffee Growth Engine 两个 AI 应用原型，围绕领域建模、规则约束、人机协作、营销决策和质量验证形成可运行的产品实践。</li><li>结合烘焙尝试、民宿酒店服务及精品咖啡消费场景开展一线观察；MBA 消费者满意度研究为 Coffee 项目提供研究基础，服务观察为 EES 场景设计提供输入。</li></ul><div class="resume-core-tags"><span>一线业务观察</span><span>消费者研究</span><span>独立产品实践</span></div><div class="resume-detail-links"><a class="resume-detail-link" href="cafe-engine.html">查看 Coffee 项目 ↗</a><a class="resume-detail-link" href="ees-agent.html">查看 EES 项目 ↗</a></div></div></div></article>
 <article class="resume-entry"><div class="resume-entry-layout"><div class="resume-entry-meta"><h3>晖致医药｜SCRM 医患沟通场景</h3><p>企业 SCRM 项目协作</p><span class="resume-entry-date">项目经历</span></div><div class="resume-entry-content"><ul><li>围绕医生社群与患者沟通服务场景，参与 SCRM 医患沟通自动化相关业务梳理，关注常见健康咨询、用药 / 治疗问题及健康指标反馈等用户诉求。</li><li>参与服务内容与场景标签梳理，协同优化问答话术、Prompt 及风险识别规则，关注 AI 回复与人工客服协作、复杂问题转交等流程。</li><li>结合社群服务反馈观察自动化服务的适用范围与风险边界，沉淀医疗健康服务场景下的用户沟通、内容管理和人机协作经验。</li></ul><div class="resume-core-tags"><span>SCRM</span><span>医患沟通</span><span>服务自动化</span><span>场景标签</span><span>风险分流</span></div></div></div></article>
